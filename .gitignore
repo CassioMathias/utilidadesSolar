@@ -1,11 +1,16 @@
 # Ignora tudo
 **
 
-# Permite entrar na pasta do projeto
-!calculoCorrente/
+# Permição pasta principal
+!.gitignore
+!index.html
 
-# Permite os arquivos principais
+# Permição pasta assets
+!assets/
+!assets/solar-icon.ico
+
+# Permição pasta do projeto calculoCorrente
+!calculoCorrente/
 !calculoCorrente/index.html
 !calculoCorrente/script.js
 !calculoCorrente/styles.css
-!.gitignore
