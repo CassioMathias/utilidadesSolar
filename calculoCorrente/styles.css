@@ -1,0 +1,125 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+
+    background-color: #0f1115;
+    color: #e5e7eb;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================
+   CONTEÚDO
+========================= */
+
+body {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #f9fafb;
+    margin-bottom: 8px;
+}
+
+h2 {
+    color: #9ca3af;
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   FORMULÁRIO
+========================= */
+
+label {
+    display: block;
+
+    margin-top: 18px;
+    margin-bottom: 6px;
+
+    color: #d1d5db;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+
+    padding: 10px 12px;
+
+    background-color: #1a1d24;
+    color: #f9fafb;
+
+    border: 1px solid #374151;
+    border-radius: 6px;
+
+    font-size: 16px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+
+/* =========================
+   BOTÃO
+========================= */
+
+button {
+    width: 100%;
+
+    margin-top: 25px;
+    padding: 12px;
+
+    background-color: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* =========================
+   RESULTADO
+========================= */
+
+#resultado {
+    margin-top: 15px;
+    padding: 20px;
+
+    background-color: #181b21;
+
+    border: 1px solid #374151;
+    border-radius: 8px;
+
+    color: #d1d5db;
+
+    line-height: 1.6;
+}
+
+#resultado strong {
+    color: #60a5fa;
+}
