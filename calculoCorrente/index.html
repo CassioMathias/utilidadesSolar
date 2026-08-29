@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <title>Utilidades Solar</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <h1>Dimensionamento de corrente de instalação</h1>
+    <h2>Cálculo da corrente dos microinversores por fase do sistema.</h2>
+
+    <label for="quantidadeMicros">Quantidade de micros</label>
+    <input id="quantidadeMicros" type="number" min="1" step="1">
+
+    <label for="potenciaMicros">Potência dos micros utilizados (W)</label>
+    <select id="potenciaMicros">
+        <option value="" selected hidden></option>
+        <option value="2000">Hoymiles HMS-2000-4T</option>
+        <option value="2250">Hoymiles HMS-2250DW-4T</option>
+    </select>
+
+    <label for="tipoFornecimento">Tipo de fornecimento do local de instalação</label>
+    <select id="tipoFornecimento">
+        <option value="" selected hidden></option>
+        <option value="1">Monofásico</option>
+        <option value="2">Bifásico</option>
+        <option value="3">Trifásico</option>
+    </select>
+
+    <button id="calcularCorrente" type="submit">Calcular</button>
+
+    <h2 id="resultado">Resultado</h2>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

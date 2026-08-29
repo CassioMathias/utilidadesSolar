@@ -1,0 +1,11 @@
+# Ignora tudo
+**
+
+# Permite entrar na pasta do projeto
+!calculoCorrente/
+
+# Permite os arquivos principais
+!calculoCorrente/index.html
+!calculoCorrente/script.js
+!calculoCorrente/styles.css
+!.gitignore
